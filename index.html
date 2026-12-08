@@ -3,23 +3,65 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Meu primeiro site</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TesteShop</title>
     <style>
         body {
+            margin: 0;
+            min-height: 100vh;
             background: #0f172a;
             color: white;
             font-family: Arial, sans-serif;
+            display: grid;
+            place-items: center;
             text-align: center;
-            padding-top: 150px;
         }
+
+        main {
+            max-width: 700px;
+            padding: 30px;
+        }
+
         h1 {
-            color: #4ade80;
+            font-size: 60px;
+            margin-bottom: 10px;
+        }
+
+        h1 span {
+            color: #60a5fa;
+        }
+
+        p {
+            color: #cbd5e1;
+            line-height: 1.7;
+        }
+
+        .status {
+            background: #14532d;
+            color: #86efac;
+            padding: 15px;
+            border-radius: 30px;
+            margin-top: 30px;
         }
     </style>
 </head>
 <body>
-    <h1>Integração realizada com sucesso!</h1>
-    <p>ChatGPT + GitHub + Hostinger</p>
-    <p>Meu primeiro site publicado.</p>
+    <main>
+        <h1><span>Teste</span>Shop</h1>
+
+        <h2>Escolha melhor. Compre com confiança.</h2>
+
+        <p>
+            Seu futuro portal de reviews, comparativos
+            e guias de compra de eletrodomésticos
+            e tecnologia para o lar.
+        </p>
+
+        <div class="status">
+            Atualização automática realizada com sucesso!
+        </div>
+
+        <p>ChatGPT + GitHub + Hostinger | Versão 2.0</p>
+    </main>
 </body>
 </html>
